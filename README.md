@@ -22,34 +22,23 @@
 
 ## ꉂ(˵˃ ᗜ ˂˵) currently working on
 
-<table width="100%" border="0" cellspacing="0" cellpadding="0" style="border: none;">
-<tr>
-<td align="center" width="50%" style="border: none;">
-
-<a href="https://discord.gg/P2s2hDFq7Q">
-  <img src="images/bloxyblitz.png" width="200" alt="BloxyBlitz logo">
-</a>
-
-### <a href="https://discord.gg/P2s2hDFq7Q">BloxyBlitz</a>
-
-BGSI and BGS arcade done in JS :3
-
-<a href="https://discord.gg/P2s2hDFq7Q">Join us on Discord!</a>
-
-</td>
-
-<td align="center" width="50%" style="border: none;">
-
-<img src="images/project2.png" width="200" alt="Novune logo">
-
-### Novune
-
-A free, ad-free, customizable music player for Android.
-
-<sub>Coming soon!</sub>
-
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://discord.gg/P2s2hDFq7Q">
+        <img src="images/bloxyblitz.png" width="200" alt="BloxyBlitz">
+      </a><br>
+      <h3><a href="https://discord.gg/P2s2hDFq7Q">BloxyBlitz</a></h3>
+      BGSI and BGS arcade done in JS :3<br><br>
+      <a href="https://discord.gg/P2s2hDFq7Q">Join us on Discord!</a>
+    </td>
+    <td align="center">
+      <img src="images/project2.png" width="200" alt="Novune"><br>
+      <h3>Novune</h3>
+      A free, ad-free, customizable music player for Android.<br><br>
+      <sub>Coming soon!</sub>
+    </td>
+  </tr>
 </table>
 
 ---
