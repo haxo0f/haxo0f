@@ -20,11 +20,11 @@
 
 ---
 
-## ꉂ(˵˃ ᗜ ˂˵) Currently working on
+## ꉂ(˵˃ ᗜ ˂˵) currently working on
 
-<table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" style="border: none;">
 <tr>
-<td align="center" width="50%">
+<td align="center" width="50%" style="border: none;">
 
 <a href="https://discord.gg/P2s2hDFq7Q">
   <img src="images/bloxyblitz.png" width="200" alt="BloxyBlitz logo">
@@ -37,9 +37,10 @@ BGSI and BGS arcade done in JS :3
 <a href="https://discord.gg/P2s2hDFq7Q">Join us on Discord!</a>
 
 </td>
-<td align="center" width="50%">
 
-<img src="images/project2.png" width="200" alt="Second project logo">
+<td align="center" width="50%" style="border: none;">
+
+<img src="images/project2.png" width="200" alt="Novune logo">
 
 ### Novune
 
