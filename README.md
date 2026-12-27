@@ -20,19 +20,36 @@
 
 ---
 
-## ꉂ(˵˃ ᗜ ˂˵) currently working on
+## ꉂ(˵˃ ᗜ ˂˵) Currently working on
 
-<p align="center">
-  <a href="https://discord.gg/P2s2hDFq7Q">
-    <img src="images/bloxyblitz.png" width="200" alt="BloxyBlitz logo">
-  </a>
-</p>
+<table>
+<tr>
+<td align="center" width="50%">
 
-<p align="center">
-  <a href="https://discord.gg/P2s2hDFq7Q"><b>BloxyBlitz</b></a><br>
-  BGSI and BGS arcade done in JS :3<br>
-  <a href="https://discord.gg/P2s2hDFq7Q">join us on discord!</a>
-</p>
+<a href="https://discord.gg/P2s2hDFq7Q">
+  <img src="images/bloxyblitz.png" width="200" alt="BloxyBlitz logo">
+</a>
+
+### <a href="https://discord.gg/P2s2hDFq7Q">BloxyBlitz</a>
+
+BGSI and BGS arcade done in JS :3
+
+<a href="https://discord.gg/P2s2hDFq7Q">Join us on Discord!</a>
+
+</td>
+<td align="center" width="50%">
+
+<img src="images/project2.png" width="200" alt="Second project logo">
+
+### Novune
+
+A free, ad-free, customizable music player for Android.
+
+<sub>Coming soon!</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
